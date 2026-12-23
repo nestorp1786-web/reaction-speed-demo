@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reaction Speed Trainer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>Reaction Speed Trainer</h1>
+        <p>Click the target as fast as you can when it appears.</p>
+      </header>
+
+      <section class="stats">
+        <div class="stat">
+          <span>Last</span>
+          <strong id="last-time">-- ms</strong>
+        </div>
+        <div class="stat">
+          <span>Average</span>
+          <strong id="avg-time">-- ms</strong>
+        </div>
+        <div class="stat">
+          <span>Best</span>
+          <strong id="best-time">-- ms</strong>
+        </div>
+      </section>
+
+      <section id="arena" class="arena" aria-live="polite">
+        <p id="status-msg" class="status-msg">Press Start to begin</p>
+        <button id="target" class="target hidden" aria-label="Click target"></button>
+      </section>
+
+      <div class="controls">
+        <button id="start-btn" class="btn-primary">Start</button>
+        <button id="reset-btn" class="btn-secondary">Reset Stats</button>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
